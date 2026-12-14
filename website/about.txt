@@ -1,1 +1,25 @@
-personal-website
+# Personal Portfolio & Learning Website
+
+I plan to build a personal website that showcases my interests, skills, creative work, and learning journey.
+
+The website will serve as a central place where people can learn about me, explore my projects, follow my progress, and discover the things I'm passionate about.
+
+### Main Sections
+
+1. **Home:** An introduction to who I am, what I do, and what visitors can expect from the website.
+
+2. **Chess:** My chess journey, games, videos, opening studies, lessons, strategies, and articles about improving at chess.
+
+3. **Technology & Programming:** My journey into computer science and software development, including projects, coding experiments, and useful things I learn along the way.
+
+4. **Music:** My musical journey, original songs, covers, videos, and other creative works.
+
+5. **Spanish:** My Spanish-learning journey, progress, experiences, and useful learning resources.
+
+6. **Projects & GitHub:** A collection of my programming projects and experiments, with links to my GitHub repositories.
+
+### Overall Goal
+
+To create a modern, responsive, visually appealing, and informative personal website that combines my identity, creativity, interests, and continuous learning in one place.
+
+The website will be built gradually, starting with HTML, CSS, and JavaScript, with room for future improvements and technologies.
